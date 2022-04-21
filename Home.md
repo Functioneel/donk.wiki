@@ -1,1 +1,1 @@
-![](https://user-images.githubusercontent.com/7660582/164432778-e123210e-98a2-4f77-8bf2-2368fb5fb68c.jpg | width=512)
+![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
