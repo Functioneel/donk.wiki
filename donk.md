@@ -1,1 +1,1 @@
-<img src="https://github.com/favicon.ico" width="48">
+<img src="https://i.imgur.com/KKNj3ge.jpg" width="256">
